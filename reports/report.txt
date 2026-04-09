@@ -1,0 +1,11 @@
+
+📊 WEATHER REPORT
+
+Mumbai | 31.99°C | 37%
+🔥 High Temp Alert: Mumbai
+Delhi | 29.05°C | 26%
+Bangalore | 32.47°C | 38%
+🔥 High Temp Alert: Bangalore
+Chennai | 31.13°C | 77%
+🔥 High Temp Alert: Chennai
+💧 High Humidity Alert: Chennai
